@@ -7,6 +7,7 @@ import android.graphics.Color;
 import android.os.Bundle;
 import android.text.Editable;
 import android.text.TextWatcher;
+import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -24,6 +25,7 @@ import java.util.Locale;
 
 public class ResultReportActivity extends AppCompatActivity {
 
+    private static final String TAG = "ResultReportActivity";
     private RecyclerView rvResults;
     private EditText etSearch;
     private LinearLayout emptyState;
@@ -118,7 +120,7 @@ public class ResultReportActivity extends AppCompatActivity {
                 } while (c.moveToNext());
             }
         } catch (Exception e) {
-            e.printStackTrace();
+            Log.e(TAG, "Error loading data", e);
         }
         applyFilters();
     }
@@ -126,7 +128,6 @@ public class ResultReportActivity extends AppCompatActivity {
     private void applyFilters() {
         String query = etSearch.getText().toString().toLowerCase();
         String selDept = spinnerDept.getSelectedItem().toString();
-        String selYear = spinnerSem.getSelectedItem().toString();
 
         filteredList.clear();
         for (StudentResult r : fullList) {
@@ -166,7 +167,7 @@ public class ResultReportActivity extends AppCompatActivity {
         boolean isPass = false;
     }
 
-    class ResultAdapter extends RecyclerView.Adapter<ResultAdapter.ViewHolder> {
+    static class ResultAdapter extends RecyclerView.Adapter<ResultAdapter.ViewHolder> {
         private final List<StudentResult> dataList;
         public ResultAdapter(List<StudentResult> list) { this.dataList = list; }
 
@@ -199,7 +200,7 @@ public class ResultReportActivity extends AppCompatActivity {
         @Override
         public int getItemCount() { return dataList.size(); }
 
-        class ViewHolder extends RecyclerView.ViewHolder {
+        static class ViewHolder extends RecyclerView.ViewHolder {
             TextView tvName, tvId, tvMarks, tvGrade, tvStatus;
             public ViewHolder(@NonNull View itemView) {
                 super(itemView);
@@ -212,6 +213,3 @@ public class ResultReportActivity extends AppCompatActivity {
         }
     }
 }
-
-
-
