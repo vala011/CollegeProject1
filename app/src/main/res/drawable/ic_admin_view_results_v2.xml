@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Teal Circle Background -->
+    <path
+        android:fillColor="#26A69A"
+        android:pathData="M50,50m-45,0a45,45 0,1 1,90 0a45,45 0,1 1,-90 0" />
+
+    <!-- White Clipboard Frame -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,20 H65 A5,5 0 0 1 70,25 V80 A5,5 0 0 1 65,85 H35 A5,5 0 0 1 30,80 V25 A5,5 0 0 1 35,20 Z" />
+
+    <!-- Clipboard Top Clip (Dark Gray) -->
+    <path
+        android:fillColor="#455A64"
+        android:pathData="M42,15 H58 V22 H42 Z" />
+
+    <!-- Result Lines (Gray) -->
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M38,40 h24 v2 h-24 Z M38,50 h24 v2 h-24 Z M38,60 h24 v2 h-24 Z M38,70 h15 v2 h-15 Z" />
+
+    <!-- Magnifying Glass (Bottom Right) -->
+    <path
+        android:strokeColor="#FF7043"
+        android:strokeWidth="5"
+        android:pathData="M75,75 m-15,0 a15,15 0 1,1 30,0 a15,15 0 1,1 -30,0" />
+    <path
+        android:strokeColor="#FF7043"
+        android:strokeWidth="6"
+        android:pathData="M85,85 l10,10" />
+
+    <!-- Checkmark inside glass (White) -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:pathData="M68,75 l4,4 l8,-8" />
+
+</vector>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Face/Skin -->
+    <path
+        android:fillColor="#E6B98E"
+        android:pathData="M50,15 Q65,15 65,35 Q65,55 50,55 Q35,55 35,35 Q35,15 50,15 Z" />
+
+    <!-- Shirt/Body -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M50,55 L20,75 L20,95 L80,95 L80,75 Z" />
+
+    <!-- Edit Circle (Red/Coral) -->
+    <path
+        android:fillColor="#E57373"
+        android:pathData="M75,75m-20,0a20,20 0,1 1,40 0a20,20 0,1 1,-40 0" />
+
+    <!-- Pencil Icon (White/Gray) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M85,65l-15,15l-4,-4l15,-15z M88,62l3,-3l4,4l-3,3z" />
+    <path
+        android:fillColor="#757575"
+        android:pathData="M66,76l-2,6l6,-2z" />
+
+</vector>

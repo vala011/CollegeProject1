@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="@android:color/white">
+
+    <TextView android:id="@+id/colYear" android:layout_width="100dp" android:layout_height="wrap_content" android:padding="12dp" android:text="Year" android:textColor="#333333" android:gravity="center" android:background="@drawable/cell_shape" />
+    <TextView android:id="@+id/colDept" android:layout_width="80dp" android:layout_height="wrap_content" android:padding="12dp" android:text="Dept" android:gravity="center" android:background="@drawable/cell_shape" />
+    <TextView android:id="@+id/colSubject" android:layout_width="120dp" android:layout_height="wrap_content" android:padding="12dp" android:text="Subject" android:gravity="center" android:background="@drawable/cell_shape" />
+    <TextView android:id="@+id/colSession" android:layout_width="80dp" android:layout_height="wrap_content" android:padding="12dp" android:text="Sess" android:gravity="center" android:background="@drawable/cell_shape" />
+    <TextView android:id="@+id/colName" android:layout_width="150dp" android:layout_height="wrap_content" android:padding="12dp" android:text="Student Name" android:gravity="start" android:background="@drawable/cell_shape" />
+    <TextView android:id="@+id/colStatus" android:layout_width="100dp" android:layout_height="wrap_content" android:padding="12dp" android:text="Status" android:textStyle="bold" android:gravity="center" android:background="@drawable/cell_shape" />
+
+</LinearLayout>

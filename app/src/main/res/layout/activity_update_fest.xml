@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:height="60dp"
+        android:layout_height="60dp"
+        android:background="#1A0DAB"
+        android:gravity="center_vertical"
+        android:padding="10dp">
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:src="@drawable/ic_menu"
+            android:rotation="180"
+            android:tint="#FFFFFF" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="15dp"
+            android:text="Update FEST"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Fest Name"
+                android:textColor="#333333"
+                android:textStyle="bold"
+                android:layout_marginBottom="5dp"/>
+            <EditText
+                android:id="@+id/etFestName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Tech Fest 2026"
+                android:background="@drawable/cell_shape"
+                android:padding="12dp"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Date"
+                android:textColor="#333333"
+                android:textStyle="bold"
+                android:layout_marginBottom="5dp"/>
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp">
+                <EditText
+                    android:id="@+id/etFestDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="15/03/2026"
+                    android:background="@drawable/cell_shape"
+                    android:padding="12dp"
+                    android:focusable="false"
+                    android:clickable="true"/>
+                <ImageView
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="10dp"
+                    android:src="@drawable/ic_calendar"
+                    android:tint="#333333"/>
+            </RelativeLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Location"
+                android:textColor="#333333"
+                android:textStyle="bold"
+                android:layout_marginBottom="5dp"/>
+            <EditText
+                android:id="@+id/etFestLocation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="College Ground"
+                android:background="@drawable/cell_shape"
+                android:padding="12dp"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Description"
+                android:textColor="#333333"
+                android:textStyle="bold"
+                android:layout_marginBottom="5dp"/>
+            <EditText
+                android:id="@+id/etFestDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="This is a technical and cultural fest..."
+                android:background="@drawable/cell_shape"
+                android:padding="12dp"
+                android:gravity="top"
+                android:minLines="5"
+                android:layout_marginBottom="30dp"/>
+
+            <Button
+                android:id="@+id/btnUpdateFestSave"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:backgroundTint="#1A0DAB"
+                android:text="UPDATE FEST"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

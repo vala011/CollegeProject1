@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Document Background -->
+    <path
+        android:fillColor="#F5F5F5"
+        android:pathData="M20,5 H70 L85,20 V95 H20 Z" />
+
+    <!-- Folded Corner -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M70,5 V20 H85 Z" />
+
+    <!-- Green Circle -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M52,30m-18,0a18,18 0,1 1,36 0a18,18 0,1 1,-36 0" />
+
+    <!-- White Checkmark -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,30 l6,6 l12,-12"
+        android:strokeWidth="4"
+        android:strokeColor="#FFFFFF" />
+
+    <!-- Document Lines -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M25,55 h55 v5 h-55 Z" />
+    <path
+        android:fillColor="#212121"
+        android:pathData="M25,68 h35 v5 h-35 Z" />
+    <path
+        android:fillColor="#212121"
+        android:pathData="M25,81 h45 v5 h-45 Z" />
+
+</vector>

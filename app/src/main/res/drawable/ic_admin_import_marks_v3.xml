@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Purple Circle Background -->
+    <path
+        android:fillColor="#9575CD"
+        android:pathData="M50,50m-45,0a45,45 0,1 1,90 0a45,45 0,1 1,-90 0" />
+
+    <!-- White Document Page -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,20 H65 L75,30 V80 H30 Z" />
+
+    <!-- Folded Corner -->
+    <path
+        android:fillColor="#D1C4E9"
+        android:pathData="M65,20 V30 H75 Z" />
+
+    <!-- Green Circle with Checkmark inside -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M52,40m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:pathData="M46,40 l4,4 l8,-8" />
+
+    <!-- Black Text Lines -->
+    <path
+        android:fillColor="#424242"
+        android:pathData="M35,55 h30 v3 h-30 Z M35,62 h25 v3 h-25 Z M35,69 h28 v3 h-28 Z" />
+
+</vector>

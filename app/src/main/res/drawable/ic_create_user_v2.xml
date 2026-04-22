@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Face/Skin -->
+    <path
+        android:fillColor="#FFCCBC"
+        android:pathData="M50,25 Q65,25 65,45 Q65,65 50,65 Q35,65 35,45 Q35,25 50,25 Z" />
+
+    <!-- Hair -->
+    <path
+        android:fillColor="#545454"
+        android:pathData="M50,20 Q70,20 70,40 L70,35 Q70,20 50,20 Q30,20 30,35 L30,40 Q30,20 50,20 Z" />
+    <path
+        android:fillColor="#545454"
+        android:pathData="M35,25 Q50,15 65,25 L65,35 Q50,25 35,35 Z" />
+
+    <!-- Shirt/Body -->
+    <path
+        android:fillColor="#9575CD"
+        android:pathData="M50,65 L25,85 L25,95 L75,95 L75,85 Z" />
+
+    <!-- Plus Circle (Teal) -->
+    <path
+        android:fillColor="#26A69A"
+        android:pathData="M80,80m-15,0a15,15 0,1 1,30 0a15,15 0,1 1,-30 0" />
+
+    <!-- Plus Sign (White) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M80,73v14M73,80h14"
+        android:strokeWidth="3"
+        android:strokeColor="#FFFFFF" />
+
+</vector>

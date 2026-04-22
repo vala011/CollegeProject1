@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Blue Circle Background -->
+    <path
+        android:fillColor="#29B6F6"
+        android:pathData="M50,50m-45,0a45,45 0,1 1,90 0a45,45 0,1 1,-90 0" />
+
+    <!-- White Book/Document -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M25,30h50v35h-50z" />
+
+    <!-- Document Lines -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M30,35h40v2h-40z M30,40h40v2h-40z M30,45h40v2h-40z M30,50h40v2h-40z M30,55h40v2h-40z" />
+
+    <!-- Blue Bookmark -->
+    <path
+        android:fillColor="#81D4FA"
+        android:pathData="M30,30v40l5,-5l5,5v-40z" />
+
+    <!-- Question Marks -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,20q0,-3 3,-3t3,3q0,2 -2,3t-1,2h-1q0,-1 1,-2t1,-2q0,-1 -1,-1t-1,1z M48,27h1v1h-1z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M55,20q0,-3 3,-3t3,3q0,2 -2,3t-1,2h-1q0,-1 1,-2t1,-2q0,-1 -1,-1t-1,1z M58,27h1v1h-1z" />
+
+    <!-- Magnifying Glass -->
+    <path
+        android:strokeColor="#1A237E"
+        android:strokeWidth="4"
+        android:pathData="M50,45m-15,0a15,15 0,1 1,30 0a15,15 0,1 1,-30 0" />
+    <path
+        android:strokeColor="#1A237E"
+        android:strokeWidth="4"
+        android:pathData="M50,60v20" />
+
+    <!-- Red Exclamation Mark -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M48,38h4v10h-4z M48,50h4v4h-4z" />
+
+</vector>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Calendar/Chart Background -->
+    <path android:fillColor="#E8EAF6" android:pathData="M20,30h60v50h-60z" />
+    <path android:fillColor="#5C6BC0" android:pathData="M20,30h60v10h-60z" />
+    <!-- Bar Chart -->
+    <path android:fillColor="#5C6BC0" android:pathData="M30,70h10v-20h-10z M45,70h10v-30h-10z M60,70h10v-15h-10z" />
+    <!-- Download Arrow -->
+    <path android:fillColor="#FF7043" android:pathData="M75,70m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+    <path android:fillColor="#FFFFFF" android:pathData="M75,65v10l-4,-4M75,75l4,-4" android:strokeWidth="2" android:strokeColor="#FFFFFF" />
+</vector>

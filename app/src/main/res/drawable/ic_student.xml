@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Orange Circle -->
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M50,50m-45,0a45,45 0,1 1,90 0a45,45 0,1 1,-90 0" />
+    <!-- Graduation Cap -->
+    <path
+        android:fillColor="#455A64"
+        android:pathData="M50,30l-25,12 25,12 25,-12z" />
+    <path
+        android:fillColor="#455A64"
+        android:pathData="M30,45v10c0,5 10,10 20,10s20,-5 20,-10v-10l-20,10z" />
+    <!-- Student Face/Body -->
+    <path
+        android:fillColor="#FFE082"
+        android:pathData="M50,45m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+</vector>

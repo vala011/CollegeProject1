@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="#1A0DAB"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="15dp">
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="35dp"
+            android:layout_height="35dp"
+            android:src="@drawable/ic_back"
+            android:padding="5dp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="15dp"
+            android:text="Edit Timetable"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Select Day to Edit"
+                android:textColor="#333333"
+                android:textSize="16sp"
+                android:layout_marginBottom="10dp"/>
+
+            <Spinner
+                android:id="@+id/spinEditDay"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:background="@drawable/edittext_bg"
+                android:layout_marginBottom="20dp"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#DDDDDD"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- Edit Fields -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Entry 1 (Morning)"/>
+            <EditText android:id="@+id/etSubject1" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Subject Name" android:background="@drawable/edittext_bg" android:padding="10dp" android:layout_marginTop="5dp"/>
+            <EditText android:id="@+id/etTime1" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Time (e.g. 9:00 AM - 10:00 AM)" android:background="@drawable/edittext_bg" android:padding="10dp" android:layout_marginTop="5dp"/>
+            <EditText android:id="@+id/etTeacher1" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Teacher Name" android:background="@drawable/edittext_bg" android:padding="10dp" android:layout_marginTop="5dp"/>
+            <EditText android:id="@+id/etRoom1" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Room No" android:background="@drawable/edittext_bg" android:padding="10dp" android:layout_marginTop="5dp" android:layout_marginBottom="20dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Entry 2 (Mid)"/>
+            <EditText android:id="@+id/etSubject2" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Subject Name" android:background="@drawable/edittext_bg" android:padding="10dp" android:layout_marginTop="5dp"/>
+            <EditText android:id="@+id/etTime2" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Time" android:background="@drawable/edittext_bg" android:padding="10dp" android:layout_marginTop="5dp"/>
+            <EditText android:id="@+id/etTeacher2" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Teacher Name" android:background="@drawable/edittext_bg" android:padding="10dp" android:layout_marginTop="5dp"/>
+            <EditText android:id="@+id/etRoom2" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Room No" android:background="@drawable/edittext_bg" android:padding="10dp" android:layout_marginTop="5dp" android:layout_marginBottom="20dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Entry 3 (Afternoon)"/>
+            <EditText android:id="@+id/etSubject3" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Subject Name" android:background="@drawable/edittext_bg" android:padding="10dp" android:layout_marginTop="5dp"/>
+            <EditText android:id="@+id/etTime3" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Time" android:background="@drawable/edittext_bg" android:padding="10dp" android:layout_marginTop="5dp"/>
+            <EditText android:id="@+id/etTeacher3" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Teacher Name" android:background="@drawable/edittext_bg" android:padding="10dp" android:layout_marginTop="5dp"/>
+            <EditText android:id="@+id/etRoom3" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Room No" android:background="@drawable/edittext_bg" android:padding="10dp" android:layout_marginTop="5dp" android:layout_marginBottom="30dp"/>
+
+            <Button
+                android:id="@+id/btnUpdateDB"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:backgroundTint="#1A0DAB"
+                android:text="Update Timetable"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

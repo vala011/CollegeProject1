@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Graduation Cap Top (Diamond Shape) -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M50,10 L90,25 L50,40 L10,25 Z" />
+
+    <!-- Cap Bottom/Side (Blue part) -->
+    <path
+        android:fillColor="#1A0DAB"
+        android:pathData="M30,28 L70,28 L65,42 L35,42 Z" />
+
+    <!-- Keyhole / Bottom Body Shape -->
+    <path
+        android:fillColor="#424242"
+        android:pathData="M50,55 C45,55 40,60 40,65 C40,68 42,70 44,72 L35,95 L65,95 L56,72 C58,70 60,68 60,65 C60,60 55,55 50,55 Z" />
+
+</vector>

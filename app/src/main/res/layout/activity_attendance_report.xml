@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- Header Blue Bar with Back Arrow Button -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="#1A0DAB"
+        android:gravity="center_vertical"
+        android:padding="10dp"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="35dp"
+            android:layout_height="35dp"
+            android:src="@drawable/ic_back"
+            android:padding="5dp"
+            android:layout_marginEnd="10dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Back" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Attendance Report"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Branch Info Section (New) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#EEEEEE"
+        android:padding="10dp"
+        android:gravity="center">
+        <TextView
+            android:id="@+id/tvReportBranchInfo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="All Departments"
+            android:textColor="#333333"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Search Bar -->
+    <EditText
+        android:id="@+id/etSearchReport"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Search by Roll No or Dept..."
+        android:padding="15dp"
+        android:background="@android:color/transparent"
+        android:textSize="16sp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#DDDDDD" />
+
+    <!-- Single Horizontal Scroll for both Header and List -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <!-- Table Header (Green) -->
+            <LinearLayout
+                android:layout_width="720dp"
+                android:layout_height="wrap_content"
+                android:background="#4CAF50"
+                android:orientation="horizontal"
+                android:padding="5dp">
+                <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="Date" android:textColor="#FFFFFF" android:textStyle="bold" android:padding="8dp" android:gravity="center"/>
+                <TextView android:layout_width="80dp" android:layout_height="wrap_content" android:text="Roll No" android:textColor="#FFFFFF" android:textStyle="bold" android:padding="8dp" android:gravity="center"/>
+                <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="ID" android:textColor="#FFFFFF" android:textStyle="bold" android:padding="8dp" android:gravity="center"/>
+                <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="Attendance" android:textColor="#FFFFFF" android:textStyle="bold" android:padding="8dp" android:gravity="center"/>
+                <TextView android:layout_width="80dp" android:layout_height="wrap_content" android:text="Year" android:textColor="#FFFFFF" android:textStyle="bold" android:padding="8dp" android:gravity="center"/>
+                <TextView android:layout_width="80dp" android:layout_height="wrap_content" android:text="Dept" android:textColor="#FFFFFF" android:textStyle="bold" android:padding="8dp" android:gravity="center"/>
+                <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="Subject" android:textColor="#FFFFFF" android:textStyle="bold" android:padding="8dp" android:gravity="center"/>
+                <TextView android:layout_width="80dp" android:layout_height="wrap_content" android:text="Session" android:textColor="#FFFFFF" android:textStyle="bold" android:padding="8dp" android:gravity="center"/>
+            </LinearLayout>
+
+            <ListView
+                android:id="@+id/lvAttendance"
+                android:layout_width="720dp"
+                android:layout_height="match_parent"
+                android:divider="#CCCCCC"
+                android:dividerHeight="0.5dp" />
+
+        </LinearLayout>
+    </HorizontalScrollView>
+
+</LinearLayout>

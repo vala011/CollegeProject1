@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <!-- Header -->
+    <LinearLayout
+        android:id="@+id/layoutHeader"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="#1A0DAB"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="15dp">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="35dp"
+            android:layout_height="35dp"
+            android:src="@drawable/ic_back"
+            android:padding="5dp"
+            android:background="?attr/selectableItemBackgroundBorderless" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="15dp"
+            android:text="Timetable"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/btnDownloadPdf"
+            android:layout_width="35dp"
+            android:layout_height="35dp"
+            android:src="@drawable/ic_pdf"
+            android:padding="5dp"
+            app:tint="#FFFFFF"
+            android:background="?attr/selectableItemBackgroundBorderless" />
+    </LinearLayout>
+
+    <!-- Using NestedScrollView for better handling of multiple lists -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/layoutHeader"
+        android:scrollbars="vertical"
+        android:fadeScrollbars="false"
+        android:scrollbarSize="6dp"
+        android:scrollbarThumbVertical="@android:color/darker_gray"
+        android:scrollbarStyle="insideOverlay"
+        android:clipToPadding="false"
+        android:paddingBottom="150dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="15dp">
+
+            <!-- Title Section -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="20dp">
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_calendar"
+                    app:tint="#1A0DAB" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:text="Class Schedule"
+                    android:textColor="#000000"
+                    android:textSize="24sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Day Selector (Top) -->
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none"
+                android:layout_marginBottom="20dp">
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <Button android:id="@+id/btnMon" style="?attr/materialButtonOutlinedStyle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="MON" android:layout_marginEnd="5dp" android:backgroundTint="#1A0DAB" android:textColor="#FFFFFF"/>
+                    <Button android:id="@+id/btnTue" style="?attr/materialButtonOutlinedStyle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TUE" android:layout_marginEnd="5dp"/>
+                    <Button android:id="@+id/btnWed" style="?attr/materialButtonOutlinedStyle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="WED" android:layout_marginEnd="5dp"/>
+                    <Button android:id="@+id/btnThu" style="?attr/materialButtonOutlinedStyle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="THU" android:layout_marginEnd="5dp"/>
+                    <Button android:id="@+id/btnFri" style="?attr/materialButtonOutlinedStyle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="FRI" />
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="15dp">
+                <TextView
+                    android:id="@+id/tvTodayTimetableLabel"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Monday's Timetable"
+                    android:textColor="#333333"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_menu"
+                    android:rotation="270"
+                    app:tint="#333333" />
+            </LinearLayout>
+
+            <!-- Main Classes List -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvTimetable"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false" />
+
+            <!-- Edit Button -->
+            <Button
+                android:id="@+id/btnEditTimetable"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:layout_marginTop="30dp"
+                android:layout_marginBottom="30dp"
+                android:backgroundTint="#1A0DAB"
+                android:text="Edit Timetable"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                app:icon="@drawable/ic_edit"
+                app:iconGravity="textStart"
+                app:cornerRadius="25dp" />
+
+            <!-- Secondary Section (Tabs Style) -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:paddingBottom="10dp"
+                android:layout_marginBottom="10dp">
+                <TextView android:id="@+id/tabMon" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="MON" android:gravity="center" android:textColor="#1A0DAB" android:textStyle="bold" android:padding="5dp"/>
+                <TextView android:id="@+id/tabTue" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="TUE" android:gravity="center" android:padding="5dp"/>
+                <TextView android:id="@+id/tabWed" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="WED" android:gravity="center" android:padding="5dp"/>
+                <TextView android:id="@+id/tabThu" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="THU" android:gravity="center" android:padding="5dp"/>
+                <TextView android:id="@+id/tabFri" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="FRI" android:gravity="center" android:padding="5dp"/>
+            </LinearLayout>
+
+            <!-- Secondary Classes List -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvTimetableSecondary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false" />
+
+            <!-- Filler View to ensure bottom content is never cut off -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="100dp" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</RelativeLayout>
